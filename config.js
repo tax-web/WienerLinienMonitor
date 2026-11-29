@@ -29,6 +29,12 @@
 
    Nach einer Änderung: Datei im Repo speichern. GitHub Pages liefert die
    neue Fassung nach einigen Minuten aus, dann am Tablet neu laden.
+
+   EINSTELLUNGEN AM GERÄT
+   Uhr lange drücken öffnet einen Einstellungsbildschirm. Was dort
+   gespeichert wird, gilt nur auf diesem Gerät und ersetzt diese Datei dort
+   vollständig. Änderungen hier wirken auf so ein Gerät erst nach
+   "Auf config.js zurücksetzen".
    ============================================================================ */
 
 const CONFIG = {

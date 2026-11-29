@@ -9,7 +9,7 @@ Adresse: https://tax-web.github.io/WienerLinienMonitor/
 
 | Datei | Inhalt | Ändern? |
 |---|---|---|
-| `config.js` | alle Einstellungen: Haltestellen, Zeilen, Zeitfenster, Wetter | ja, hier wird angepasst |
+| `config.js` | Grundeinstellung für alle Geräte: Haltestellen, Zeilen, Zeitfenster, Wetter | ja, oder am Gerät (siehe unten) |
 | `index.html` | Anzeige und Programmlogik | nur bei neuen Funktionen |
 | `fully-settings.json` | Einstellungen für Fully Kiosk zum Importieren | bei Bedarf |
 
@@ -24,6 +24,26 @@ Adresse: https://tax-web.github.io/WienerLinienMonitor/
 
 Kopfzeile: Uhr, Wetter (Open-Meteo, Symbol und °C), Status. Passen nicht alle Kästen auf den
 Bildschirm, lässt sich die Seite scrollen, die Kopfzeile bleibt stehen.
+
+## Einstellungen am Gerät
+
+Die Uhr in der Kopfzeile knapp eine Sekunde gedrückt halten öffnet den Einstellungsbildschirm.
+Alternativ die Adresse mit `#einstellungen` am Ende aufrufen.
+
+- Kästen ein- und ausblenden, verschieben, löschen, neuen Kasten per RBL anlegen
+- Überschrift, Zeilen, Abfahrten je Zeile, Filter, Störungsmeldungen
+- Nachtruhe, Abrufintervall, Wetter
+- Anschluss an die S-Bahn: Fußweg, Umstieg, Zeitfenster, Fahrzeiten
+
+"Speichern" legt die Einstellungen im Browser-Speicher **dieses Geräts** ab und lädt die Anzeige
+neu. Sie ersetzen dort `config.js` vollständig, auch wenn `config.js` später geändert wird.
+"Auf config.js zurücksetzen" löscht den Gerätespeicher, danach gilt wieder `config.js`.
+
+Übertragen auf ein anderes Gerät: "Exportieren", Text kopieren, am anderen Gerät "Importieren",
+einfügen, "Übernehmen" und "Speichern".
+
+In Fully Kiosk darf der Web-Speicher nicht beim Neuladen gelöscht werden
+(`deleteWebstorageOnReload: false`, so in `fully-settings.json`).
 
 ## Einstellungen ändern
 

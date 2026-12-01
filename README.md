@@ -5,6 +5,33 @@ Kein Server: eine HTML-Seite, eine Einstellungsdatei, ausgeliefert über GitHub 
 
 Adresse: https://tax-web.github.io/WienerLinienMonitor/
 
+## Installation auf neuem Gerät
+
+1. **Fully Kiosk Browser installieren**
+   - Android mit Play Store: [Fully Kiosk Browser im Play Store](https://play.google.com/store/apps/details?id=de.ozerov.fully)
+   - Fire-Tablet ohne Play Store: APK von [fully-kiosk.com](https://www.fully-kiosk.com/) laden
+     (Installation aus unbekannten Quellen erlauben)
+2. **PLUS-Lizenz** in Fully aktivieren. Ohne PLUS fehlt die CORS-Freigabe und die Anzeige bleibt
+   leer. Testen geht vorher kostenlos, dann mit Wasserzeichen.
+3. **Einstellungen importieren**
+   - [fully-settings.json](https://raw.githubusercontent.com/tax-web/WienerLinienMonitor/main/fully-settings.json)
+     auf dem Gerät herunterladen
+   - in Fully: Einstellungen, Other Settings, Import Settings, Datei wählen
+   - Alternativ von Hand: Startseite `https://tax-web.github.io/WienerLinienMonitor/` und unter
+     Advanced Web Settings, "Remove X-Frame, CSP and CORS protection" die vier Adressen aus dem
+     Abschnitt [Fully Kiosk](#fully-kiosk) eintragen
+4. **Von Hand nachstellen:** Hochformat, Bildschirm aus 0:00 bis 5:30 (Sleep Schedule), bei
+   Bedarf Kiosk-Modus, aber erst nach dem Setzen einer PIN.
+5. **Prüfen:** Nach dem Neuladen erscheinen Uhr, Wetter und Abfahrten.
+6. **Optional, Einstellungen vom alten Gerät übernehmen:** am alten Gerät Uhr lange drücken,
+   "Exportieren", Text kopieren und z. B. per Mail schicken. Am neuen Gerät Uhr lange drücken,
+   "Importieren", einfügen, "Übernehmen", "Speichern".
+
+In einem normalen Browser (Chrome am Handy) erscheint die Seite, Abfahrten aber nicht, weil der
+Browser die Abfragen sperrt. Dafür braucht es Fully oder eine eigene App.
+
+Haltestellennummern: [till.mabe.at/rbl](https://till.mabe.at/rbl/)
+
 ## Dateien
 
 | Datei | Inhalt | Ändern? |

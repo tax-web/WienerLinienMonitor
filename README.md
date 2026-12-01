@@ -30,7 +30,38 @@ Adresse: https://tax-web.github.io/WienerLinienMonitor/
 In einem normalen Browser (Chrome am Handy) erscheint die Seite, Abfahrten aber nicht, weil der
 Browser die Abfragen sperrt. Dafür braucht es Fully oder eine eigene App.
 
-Haltestellennummern: [till.mabe.at/rbl](https://till.mabe.at/rbl/)
+**iPhone und iPad:** Fully Kiosk gibt es nur für Android, nicht im App Store. Die Kiosk-Browser
+für iOS bauen auf Safari auf und heben die Sperre nach bisherigem Stand nicht auf. Auf dem iPhone
+funktioniert die Anzeige erst mit einem kleinen Weiterleitungsdienst (noch nicht eingerichtet).
+
+## Haltestellen einstellen
+
+**Nummer suchen (Wiener Linien)**
+1. [till.mabe.at/rbl](https://till.mabe.at/rbl/) öffnen und den Haltestellennamen eingeben.
+2. Die gewünschte Richtung wählen. Jede Richtung hat eine eigene Nummer.
+3. Die Zahl bei "RBL/StopId" notieren, z. B. 1648.
+
+**Neuen Kasten anlegen (nur dieses Gerät)**
+1. Uhr lange drücken.
+2. Unten im Feld "RBL" die Nummer eingeben, "Kasten Wiener Linien hinzufügen".
+3. Im neuen Kasten Überschrift und Untertitel anpassen, z. B. "Eberstorferweg" und
+   "58B Richtung Hietzing".
+4. Zeilen und Abfahrten je Zeile wählen. Optional "Nur Linie" setzen, z. B. `^58B$`, wenn an
+   der Haltestelle mehrere Linien halten und nur eine angezeigt werden soll.
+5. Mit den Pfeilen an die gewünschte Stelle schieben, "Speichern".
+
+**Bestehenden Kasten ändern:** Uhr lange drücken, die Nummer im Feld "Haltestellen (RBL)"
+ersetzen. Mehrere Nummern mit Beistrich trennen, z. B. `1648, 1649`, dann zeigt der Kasten beide
+Steige gemeinsam.
+
+**Bahnhof (ÖBB):** Die Bahnhofsnummer (evaId) steht im S-Bahn-Kasten im Feld
+"Bahnhofsnummer". Für einen anderen Bahnhof diese Adresse im Browser öffnen, am Ende den Namen
+einsetzen und den Wert bei `extId` übernehmen:
+`https://fahrplan.oebb.at/bin/ajax-getstop.exe/dn?REQ0JourneyStopsS0A=1&REQ0JourneyStopsB=12&js=true&S=Atzgersdorf`
+Einen zusätzlichen ÖBB-Kasten gibt es nur über `config.js` (bestehenden Block kopieren).
+
+**Für alle Geräte gleichzeitig:** Haltestellen in `config.js` auf GitHub ändern statt am Gerät.
+Geräte mit eigenen Einstellungen übernehmen das erst nach "Auf config.js zurücksetzen".
 
 ## Dateien
 

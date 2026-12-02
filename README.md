@@ -14,8 +14,8 @@ Adresse: https://tax-web.github.io/WienerLinienMonitor/
 2. **PLUS-Lizenz** in Fully aktivieren. Ohne PLUS fehlt die CORS-Freigabe und die Anzeige bleibt
    leer. Testen geht vorher kostenlos, dann mit Wasserzeichen.
 3. **Einstellungen importieren**
-   - [fully-settings.json](https://raw.githubusercontent.com/tax-web/WienerLinienMonitor/main/fully-settings.json)
-     auf dem Gerät herunterladen
+   - Auf dem Gerät die [Download-Seite](https://tax-web.github.io/WienerLinienMonitor/einrichten.html)
+     öffnen und `fully-settings.json` herunterladen
    - in Fully: Einstellungen, Other Settings, Import Settings, Datei wählen
    - Alternativ von Hand: Startseite `https://tax-web.github.io/WienerLinienMonitor/` und unter
      Advanced Web Settings, "Remove X-Frame, CSP and CORS protection" die vier Adressen aus dem
